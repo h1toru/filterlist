@@ -8,4 +8,7 @@
 ! Entries: -
 !————————————————————————————————————————————————————————————————————————————————————————————————————
 
+||gemini.google.com^
 ||bus-ie.aibotplatform.com^
+
+!#include ublock-add

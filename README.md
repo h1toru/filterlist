@@ -129,7 +129,7 @@ Block access to specific service or category.
 | Adblock | `\|\|example.co.jp^` | [Pi-Hole]() (V6+), [AdGuard DNS](), [AdGuard Home](), [Technitium DNS Server](https://technitium.com/dns/), [uBlock Origin](https://github.com/gorhill/uBlock) |
 | Wildcard | `example.co.*` `*.example.co.*` | [PersonalDNSFilter](https://github.com/IngoZenz/personaldnsfilter)'s *additional hosts*, [YogaDNS](https://www.yogadns.com) |
 | RegEx | `/^(^\|\/\|\.)example\.co\.[a-z]{2}($\|\/)/` | [AdGuard DNS](), [uBlock Origin](https://github.com/gorhill/uBlock) |
-| uBlock | `example.co.jp##.ads` | [uBlock Origin](https://github.com/gorhill/uBlock) |
+| uBlock | | [uBlock Origin](https://github.com/gorhill/uBlock), [uBlock Lite](), [AdGuard Ad Blocker]() |
 
 ## Filterlist Recommendation
 
