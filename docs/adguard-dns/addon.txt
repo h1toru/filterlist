@@ -1,3 +1,4 @@
+# Known tracking/malicious domains that are not included in, or covered by the most known/used filterlists.
 ||content.garena.com^
 ||floatingmenu.cn^
 ||mumu.163.com^
