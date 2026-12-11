@@ -67,20 +67,23 @@ Guide to optimize your AdGuard DNS settings —Improving privacy and security an
 
 #### *Disallowed clients* <a name="access-settings--disallowed-clients"></a>
 
-- **AAAA type request**
-  >Block IPv6 type request.
+- **Source IPv6 address**
+  > Block any device connecting from an IPv6 address.
   ```
   ::/0
   ```
 
 #### *Disallowed domains* <a name="access-settings--disallowed-domains"></a>
 
-- **HTTPS type request**
-  > Block HTTPS type request.
+- **HTTPS and AAAA type request**
+  > Block HTTPS and AAAA (IPv6) type request / lookup.
+  >
+  > *HTTPS type background-query are commonly used on Apple devices.
   ```
-  ||*^$dnstype=HTTPS
+  $dnstype=HTTPS|AAAA
+  @@||*-dnsotls-ds.metric.gstatic.com^$dnstype=HTTPS|AAAA
   ```
-  > This type of background-query are commonly used on Apple devices.
+  > `*-dnsotls-ds.metric.gstatic.com` is whitelisted in order to prevent connection lost on Android built-in Private DNS.
 - **Top Domain**
   > Block tracking domains that makes frequent, or spamming requests which increases the number of queries.
   >

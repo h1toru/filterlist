@@ -3,11 +3,11 @@
 ! Description: Block Gambling-related domains.
 ! Homepage: https://github.com/h1toru/filterlist
 !
-! Last modified: 2026-11
+! Last modified: 2026-12
 ! Format: uBlock
 ! Entries: -
 !————————————————————————————————————————————————————————————————————————————————————————————————————
 
 ! ——— Search query
-/(\?|\&)q\=[^&]*(judi|gacor|slot|scatter|petir|dewanaga|xo368|yyrr)/
+/(\?|\&)q\=[^&]*(judi|gacor|slot|scatter|petir|dewanaga|xo368|yyrr|)/
 /(^|\/)search\.yahoo\.com/search\?([^&]+\&)*p\=[^&]*(judi|gacor|slot|scatter|petir|dewanaga|xo368|yyrr)/

@@ -3,7 +3,7 @@
 ! Description: Block media CDNs to reduce data usage.
 ! Homepage: https://github.com/h1toru/filterlist
 !
-! Last modified: 2026-11
+! Last modified: 2026-12
 ! Format: Adblock
 ! Entries: -
 !————————————————————————————————————————————————————————————————————————————————————————————————————
@@ -76,6 +76,7 @@
 ! Shopee Live
 ||live.shopee.co.id^
 ||live-apm.shopee.co.id^
+||livestream.shopee.co.id^
 
 ! Shopee Games
 ||games.shopee.co.id^

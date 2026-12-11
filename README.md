@@ -121,15 +121,15 @@ Block access to specific service or category.
 
 ## Filter Format / Syntax <a name="format"></a>
 
-| Format | Syntax | Tool |
-| :- | :- | :- |
+| Format | Syntax | Tools | Description |
+| :- | :- | :- | :- |
 | Plain | `example.co.jp` `ads.example.co.jp` | |
 | Hosts | `0.0.0.0 example.co.jp` `0.0.0.0 ads.example.co.jp` | [Native hosts file](/TOOLS.md/#native-hosts), [AdAway](https://github.com/AdAway/AdAway), [SwitchHosts](https://github.com/oldj/SwitchHosts) |
 | Domain | `example.co.jp` | [PersonalDNSFilter](https://github.com/IngoZenz/personaldnsfilter), [Technitium DNS Server](https://technitium.com/dns/) |
-| Adblock | `\|\|example.co.jp^` | [Pi-Hole]() (V6+), [AdGuard DNS](), [AdGuard Home](), [Technitium DNS Server](https://technitium.com/dns/), [uBlock Origin](https://github.com/gorhill/uBlock) |
+| Adblock | `\|\|example.co.jp^` | [Pi-Hole]() (V6+), [AdGuard DNS](), [AdGuard Home](), [Technitium DNS Server](https://technitium.com/dns/), [uBlock Origin](https://github.com/gorhill/uBlock) | Standard Adblock syntax. Compatible with most host-level (app/software), browser-level (extension/built-in) and DNS-level filtering tools. |
 | Wildcard | `example.co.*` `*.example.co.*` | [PersonalDNSFilter](https://github.com/IngoZenz/personaldnsfilter)'s *additional hosts*, [YogaDNS](https://www.yogadns.com) |
-| RegEx | `/^(^\|\/\|\.)example\.co\.[a-z]{2}($\|\/)/` | [AdGuard DNS](), [uBlock Origin](https://github.com/gorhill/uBlock) |
-| uBlock | | [uBlock Origin](https://github.com/gorhill/uBlock), [uBlock Lite](), [AdGuard Ad Blocker]() |
+| AdGuard | | [AdGuard]() (Extension, App, Home, DNS), [uBlock Origin]() | Standard Adblock syntax, RegEx, and AdGuard specific syntax.
+| uBlock | | [uBlock Origin](), [AdGuard Extension](), [Brave Shields]() | Standard Adblock syntax and most browser-level (extension/built-in) filtering syntax. Compatible with browser-level filtering. |
 
 ## Filterlist Recommendation
 

@@ -1,0 +1,15 @@
+# Fix YouTube watch history
+s.youtube.com
+
+# Fix breakage on certain apps
+auth.split.io
+api.split.io
+sdk.split.io
+cdn.split.io
+
+# Fix syncing on certain Google apps
+notes-pa.googleapis.com
+notes-pa-alv.googleapis.com
+
+# False-positives sites
+filebin.net

@@ -3,17 +3,14 @@
 ||floatingmenu.cn^
 ||mumu.163.com^
 ||store-api.mumuglobal.com^
-||mumu.res.netease.com^
-||nie.res.netease.com^
+/(mumu|nie)\.res\.netease\.com$/
 ||wshareit.com^
 ||ushareit.org^
-||shareitlite.com^
-||shareitgames.com^
+/(^|\.)shareit(lite|games)\.com$/
 ||abtest.omiapp.me^
 ||report.mc.moontontech.com^
 ||global-report.ml.youngjoygame.com^
-||pullcf.com^
-||pullcm.com^
+/(^|\.)pullc(f|m)\.com$/
 ||tracking.seabank.co.id^
 ||apm.seabank.co.id^
 
