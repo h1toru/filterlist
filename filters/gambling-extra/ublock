@@ -9,5 +9,5 @@
 !————————————————————————————————————————————————————————————————————————————————————————————————————
 
 ! ——— Search query
-/(\?|\&)q\=[^&]*(judi|gacor|slot|scatter|petir|dewanaga|xo368|yyrr|)/
-/(^|\/)search\.yahoo\.com/search\?([^&]+\&)*p\=[^&]*(judi|gacor|slot|scatter|petir|dewanaga|xo368|yyrr)/
+/(\?|\&)q\=[^&]*(judi|gacor|slot|scatter|petir|dewanaga|xo368|yyrr|cash77)/$document
+/\/search\?([^&]+\&)*p\=[^&]*(judi|gacor|slot|scatter|petir|dewanaga|xo368|yyrr|cash77)/$document,domain=search.yahoo.com
